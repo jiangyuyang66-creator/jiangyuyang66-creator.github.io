@@ -1,0 +1,22 @@
+title: Yuyang Jiang
+email: jiangyuyang66@gmail.com
+description: >-
+  Undergraduate student in Communication Engineering at Xidian University.
+  Interested in machine learning, signal processing, and multimedia communication.
+baseurl: ""
+url: "https://jiangyuyang66-creator.github.io"
+github_username: jiangyuyang66-creator
+
+# Build settings
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - .gitignore
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - node_modules/

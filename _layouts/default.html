@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ site.description }}">
+  <title>{{ site.title }}{% if page.title %} — {{ page.title }}{% endif %}</title>
+
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url | replace:'index.html','' }}">
+
+  <!-- Favicon: shuttlecock emoji as favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏸</text></svg>">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <div class="nav-container">
+      <a href="#about" class="nav-brand">{{ site.title }}</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#research-interests">Research</a>
+        <a href="#selected-projects">Projects</a>
+        <a href="#personal-interests">Personal</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="page-content">
+    <div class="content-container">
+      {{ content }}
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <p>
+        <span class="footer-icon">🏸</span>
+        &copy; {{ site.time | date: '%Y' }} {{ site.title }}
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
